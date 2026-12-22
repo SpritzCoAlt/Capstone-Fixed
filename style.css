@@ -1,0 +1,39 @@
+/* Shared styles for every page. Layout is done with Tailwind classes in the HTML. */
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;800&display=swap");
+
+html { scroll-behavior: smooth; }
+/* "body h1" (not just "h1") so these win over the Tailwind reset */
+body { font-family: "Atkinson Hyperlegible", Verdana, sans-serif; color: #14213d; }
+body h1, body h2, body h3, .display { font-family: "Gabarito", "Trebuchet MS", sans-serif; }
+body h1 { font-size: clamp(2.7rem, 10vw, 6.5rem); font-weight: 800; line-height: 0.98; text-wrap: balance; }
+body h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 800; line-height: 1.1; text-wrap: balance; }
+body h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+
+/* Links inside text */
+.text a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 700; }
+.text a:hover { background: #ffd23f; }
+a:focus-visible, button:focus-visible { outline: 4px solid #14213d; outline-offset: 3px; }
+nav a:focus-visible, nav button:focus-visible, footer a:focus-visible { outline-color: #ffd23f; }
+
+/* Bullet lists */
+.dots { list-style: disc; padding-left: 1.25rem; }
+.dots li { padding-left: 0.35rem; }
+.dots li + li { margin-top: 0.9rem; }
+
+/* Flowers move a little, like there is a breeze */
+.sway { transform-origin: 50% 100%; animation: sway 6s ease-in-out infinite alternate; }
+.sway:nth-child(2n) { animation-duration: 7.5s; animation-delay: -3s; }
+.sway:nth-child(3n) { animation-duration: 5s; animation-delay: -1.5s; }
+@keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(2.5deg); } }
+
+/* Flowers that are not counted in "1 in 3" pictures */
+.not-counted { filter: brightness(0); opacity: 0.18; }
+
+/* Speech bubbles on the psychotherapy page */
+.bubble { position: relative; background: #fff; border-radius: 1.5rem; padding: 1.5rem; }
+.bubble::after { content: ""; position: absolute; left: 2rem; bottom: -17px; border: solid transparent; border-width: 18px 22px 0 0; border-top-color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sway { animation: none; }
+}

@@ -1,94 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
-<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./output.css" rel="stylesheet">
+  <title>Mental Health Matters</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <title>Home</title>
+  <link href="./style.css" rel="stylesheet">
 </head>
+<body class="bg-white">
 
-<nav class="bg-blue-500 text-white shadow-md">
-  <div class="bg-nvb max-w-7xl mx-auto px-1 sm:px-1 lg:px-1">
-    <div class="bg-nvb flex items-center justify-between h-14">
-      
-     
-      <div class="shrink-0 flex items-center">
-        <a href="/">
-          <img class="h-8 w-auto" src="./assets/mhmresearch.org.svg" alt="MHM Research" />
-        </a>
-      </div>
+<nav class="bg-blue-600 text-white">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="./index.html" class="shrink-0">
+      <img class="h-9 w-auto -ml-4" src="./assets/mhmresearch.org.svg" alt="MHM Research home">
+    </a>
 
-     
-      <div class="hidden md:flex items-center space-x-6 text-base font-sans">
-        <a href="/" class="text-white hover:text-gray-300 transition-colors">Home</a>
-        <a href="./research.html" class="text-white hover:text-gray-300 transition-colors">Research</a>
-        <a href="./illnesses.html" class="text-white hover:text-gray-300 transition-colors">Illnesses</a>
-        <a href="./medicine.html" class="text-white hover:text-gray-300 transition-colors">Medicine</a>
-        <a href="./psychotherapy.html" class="text-white hover:text-gray-300 transition-colors">Psychotherapy</a>
-      </div>
-
-      <div class="flex md:hidden">
-        <button id="mobile-menu-btn" type="button" class="p-2 text-white hover:text-gray-300 focus:outline-none" aria-label="View Menu">
-          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-
+    <div class="hidden md:flex items-center gap-7 text-lg">
+      <a href="./index.html" class="py-1 border-b-4 border-white" aria-current="page">Home</a>
+      <a href="./research.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Research</a>
+      <a href="./illnesses.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Illnesses</a>
+      <a href="./medicine.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Medicine</a>
+      <a href="./psychotherapy.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Psychotherapy</a>
     </div>
+
+    <button id="mobile-menu-btn" type="button" class="md:hidden p-2 -mr-2" aria-label="View Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
   </div>
 
-  
-  <div id="mobile-menu" class="hidden md:hidden px-5 pt-2 pb-4 space-y-2">
-    <a href="/" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Home</a>
-    <a href="./research.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Research</a>
-    <a href="./illnesses.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Illnesses</a>
-    <a href="./medicine.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Medicine</a>
-    <a href="./psychotherapy.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Psychotherapy</a>
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-5">
+    <a href="./index.html" class="block py-3 text-xl border-t border-blue-400 font-bold" aria-current="page">Home</a>
+    <a href="./research.html" class="block py-3 text-xl border-t border-blue-400">Research</a>
+    <a href="./illnesses.html" class="block py-3 text-xl border-t border-blue-400">Illnesses</a>
+    <a href="./medicine.html" class="block py-3 text-xl border-t border-blue-400">Medicine</a>
+    <a href="./psychotherapy.html" class="block py-3 text-xl border-t border-blue-400">Psychotherapy</a>
   </div>
 </nav>
+
+<main>
+
+  <header class="relative bg-[#bfe3ff] overflow-hidden">
+    <div class="absolute -top-14 -right-14 w-32 h-32 md:-top-16 md:-right-16 md:w-80 md:h-80 rounded-full bg-[#ffd23f]" aria-hidden="true"></div>
+    <div class="relative z-10 max-w-6xl mx-auto px-6 pt-16 md:pt-24 pb-72 md:pb-64">
+      <h1 class="max-w-3xl">Mental Health Matters</h1>
+      <p class="mt-6 text-xl md:text-2xl leading-snug max-w-lg">MHM is a website created to spread awareness and the importance of mental health.</p>
+      <a href="./illnesses.html" class="display inline-block mt-8 text-xl font-semibold bg-[#14213d] text-white px-7 py-4 rounded-lg hover:bg-blue-600">See the illness list</a>
+    </div>
+    <div class="absolute inset-x-0 bottom-4 flex items-end justify-around px-2" aria-hidden="true">
+      <img src="./assets/plants/daisy.svg" alt="" class="sway h-24 md:h-32 w-auto">
+      <img src="./assets/plants/tulip.svg" alt="" class="sway h-32 md:h-40 w-auto">
+      <img src="./assets/plants/bell.svg" alt="" class="sway h-28 md:h-44 w-auto hidden sm:block">
+      <img src="./assets/plants/sun.svg" alt="" class="sway h-40 md:h-48 w-auto">
+      <img src="./assets/plants/poppy.svg" alt="" class="sway h-36 md:h-60 w-auto hidden md:block">
+      <img src="./assets/plants/daisy.svg" alt="" class="sway h-44 md:h-72 w-auto hidden sm:block">
+      <img src="./assets/plants/tulip.svg" alt="" class="sway h-48 md:h-80 w-auto hidden md:block">
+      <img src="./assets/plants/bell.svg" alt="" class="sway h-44 md:h-80 w-auto">
+      <img src="./assets/plants/sun.svg" alt="" class="sway h-60 md:h-[27rem] w-auto">
+      <img src="./assets/plants/poppy.svg" alt="" class="sway h-52 md:h-[22rem] w-auto">
+    </div>
+    <div class="absolute inset-x-0 bottom-0 h-5 bg-[#2a8a55]"></div>
+  </header>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 pt-16 md:pt-20 pb-10">
+      <h2>What do you want to learn about?</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5">
+      <a href="./add.html" class="group bg-[#7ed09e] flex lg:flex-col items-end lg:items-stretch justify-between px-6 pt-8 overflow-hidden">
+        <span class="display text-3xl lg:text-2xl xl:text-3xl font-extrabold pb-8 lg:pb-0 group-hover:underline decoration-4 underline-offset-4">ADD</span>
+        <img src="./assets/plants/bell.svg" alt="" class="h-36 lg:h-64 w-auto lg:mx-auto lg:mt-8 origin-bottom transition-transform duration-300 group-hover:scale-110">
+      </a>
+      <a href="./adhd.html" class="group bg-[#ffd23f] flex lg:flex-col items-end lg:items-stretch justify-between px-6 pt-8 overflow-hidden">
+        <span class="display text-3xl lg:text-2xl xl:text-3xl font-extrabold pb-8 lg:pb-0 group-hover:underline decoration-4 underline-offset-4">ADHD</span>
+        <img src="./assets/plants/sun.svg" alt="" class="h-36 lg:h-64 w-auto lg:mx-auto lg:mt-8 origin-bottom transition-transform duration-300 group-hover:scale-110">
+      </a>
+      <a href="./anxiety.html" class="group bg-[#ff9447] flex lg:flex-col items-end lg:items-stretch justify-between px-6 pt-8 overflow-hidden">
+        <span class="display text-3xl lg:text-2xl xl:text-3xl font-extrabold pb-8 lg:pb-0 group-hover:underline decoration-4 underline-offset-4">Anxiety</span>
+        <img src="./assets/plants/daisy.svg" alt="" class="h-36 lg:h-64 w-auto lg:mx-auto lg:mt-8 origin-bottom transition-transform duration-300 group-hover:scale-110">
+      </a>
+      <a href="./depression.html" class="group bg-[#9dbcff] flex lg:flex-col items-end lg:items-stretch justify-between px-6 pt-8 overflow-hidden">
+        <span class="display text-3xl lg:text-2xl xl:text-3xl font-extrabold pb-8 lg:pb-0 group-hover:underline decoration-4 underline-offset-4">Depression</span>
+        <img src="./assets/plants/tulip.svg" alt="" class="h-36 lg:h-64 w-auto lg:mx-auto lg:mt-8 origin-bottom transition-transform duration-300 group-hover:scale-110">
+      </a>
+      <a href="./schizophrenia.html" class="group bg-[#ffa6c9] flex lg:flex-col items-end lg:items-stretch justify-between px-6 pt-8 overflow-hidden sm:col-span-2 lg:col-span-1">
+        <span class="display text-3xl lg:text-2xl xl:text-3xl font-extrabold pb-8 lg:pb-0 group-hover:underline decoration-4 underline-offset-4">Schizophrenia</span>
+        <img src="./assets/plants/poppy.svg" alt="" class="h-36 lg:h-64 w-auto lg:mx-auto lg:mt-8 origin-bottom transition-transform duration-300 group-hover:scale-110">
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>About MHM</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <p class="max-w-prose">While our data is specifically targeted toward young adults &amp; teens, symptoms and treatments are still highly corresponding with adults.</p>
+        <p class="mt-5 max-w-prose">MHM has been created as a high school capstone project, with the hope of helping those who need it.</p>
+        <p class="mt-5 max-w-prose">See <a href="./research.html">our research</a> for the key findings and sources.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid md:grid-cols-2" aria-label="Treatment">
+    <a href="./psychotherapy.html" class="group bg-[#ff8f7d] flex items-end justify-between gap-4 overflow-hidden px-6 md:px-12">
+      <span class="py-14">
+        <span class="display block text-3xl md:text-4xl font-extrabold group-hover:underline decoration-4 underline-offset-4">Psychotherapy</span>
+        <span class="block mt-3 text-lg max-w-xs">Types of therapy, and how to find a therapist.</span>
+      </span>
+      <img src="./assets/plants/pair.svg" alt="" class="h-44 md:h-56 w-auto shrink-0">
+    </a>
+    <a href="./medicine.html" class="group bg-[#5fd0c8] flex items-end justify-between gap-4 overflow-hidden px-6 md:px-12">
+      <span class="py-14">
+        <span class="display block text-3xl md:text-4xl font-extrabold group-hover:underline decoration-4 underline-offset-4">Medicine</span>
+        <span class="block mt-3 text-lg max-w-xs">How different medicines help, and how to use them safely.</span>
+      </span>
+      <img src="./assets/plants/herb.svg" alt="" class="h-44 md:h-56 w-auto shrink-0">
+    </a>
+  </section>
+</main>
+
+<footer class="bg-[#14213d] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-16 grid gap-8 md:grid-cols-2 md:items-center">
+    <div>
+      <h2>Need help now?</h2>
+      <p class="mt-4 text-lg leading-relaxed max-w-prose">If you or someone you know is struggling or in crisis, contact the 988 Suicide &amp; Crisis Lifeline (U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</p>
+    </div>
+    <div class="flex flex-wrap gap-4 md:justify-end">
+      <a href="tel:988" class="display text-2xl font-semibold bg-[#ffd23f] text-[#14213d] px-7 py-4 rounded-lg hover:bg-white">Call 988</a>
+      <a href="sms:988" class="display text-2xl font-semibold border-2 border-white px-7 py-4 rounded-lg hover:bg-white hover:text-[#14213d]">Text 988</a>
+    </div>
+  </div>
+  <p class="max-w-6xl mx-auto px-6 pb-10 text-slate-300">Mental Health Matters is a high school capstone project. It is for education only, and does not replace advice from a doctor.</p>
+</footer>
 
 <script>
   const btn = document.getElementById('mobile-menu-btn');
   const menu = document.getElementById('mobile-menu');
 
   btn.addEventListener('click', () => {
-    menu.classList.toggle('hidden');
+    const closed = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!closed));
   });
 </script>
-
-<div class="my-1.5"></div>
-<body class="bg-slate-100">
-    <div class="my-5"></div>
-    <div class="grid place-items-center">
-        <h1 class="text-3xl text-black font-bold">About MHM</h1>
-        <div class="my-0.5"></div>
-        <p class="px-4 text-black font-sans text-wrap">MHM, or Mental Health Matters, is a website created to spread awareness and the importance of mental health. <br>
-           While our data is specifically targeted toward young adults & teens, symptoms and treatments are still highly corresponding with adults.</p>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">MHM has been created as a high school capstone project, with the hope of helping those who need it.</p>
-    </div>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Where to Start</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - <a href="./illnesses.html" class="underline hover:text-slate-800">Illnesses</a>: symptoms and causes of common mental illnesses<br>
-          - <a href="./medicine.html" class="underline hover:text-slate-800">Medicine</a>: how different medicines help, and how to use them safely<br>
-          - <a href="./psychotherapy.html" class="underline hover:text-slate-800">Psychotherapy</a>: types of therapy, and how to find a therapist<br>
-          - <a href="./research.html" class="underline hover:text-slate-800">Research</a>: our key findings and sources
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Need Help Now?</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          <b>If you or someone you know is struggling or in crisis, call or text 988 (Suicide &amp; Crisis Lifeline, U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</b>
-        </p>
-    <div class="space-x-8"></div>
 </body>
 </html>

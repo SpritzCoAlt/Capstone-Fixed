@@ -1,82 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
-<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./output.css" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
   <title>Mental Illnesses</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./style.css" rel="stylesheet">
 </head>
+<body class="bg-white">
 
-<nav class="bg-blue-500 text-white shadow-md">
-  <div class="max-w-7xl mx-auto px-1 sm:px-1 lg:px-1">
-    <div class="flex items-center justify-between h-14">
-      
-     
-      <div class="shrink-0 flex items-center">
-        <a href="/">
-          <img class="h-8 w-auto" src="./assets/mhmresearch.org.svg" alt="MHM Research" />
-        </a>
-      </div>
+<nav class="bg-blue-600 text-white">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="./index.html" class="shrink-0">
+      <img class="h-9 w-auto -ml-4" src="./assets/mhmresearch.org.svg" alt="MHM Research home">
+    </a>
 
-     
-      <div class="hidden md:flex items-center space-x-6 text-base font-sans">
-        <a href="/" class="text-white hover:text-gray-300 transition-colors">Home</a>
-        <a href="./research.html" class="text-white hover:text-gray-300 transition-colors">Research</a>
-        <a href="./illnesses.html" class="text-white hover:text-gray-300 transition-colors">Illnesses</a>
-        <a href="./medicine.html" class="text-white hover:text-gray-300 transition-colors">Medicine</a>
-        <a href="./psychotherapy.html" class="text-white hover:text-gray-300 transition-colors">Psychotherapy</a>
-      </div>
-
-      <div class="flex md:hidden">
-        <button id="mobile-menu-btn" type="button" class="p-2 text-white hover:text-gray-300 focus:outline-none" aria-label="View Menu">
-          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-
+    <div class="hidden md:flex items-center gap-7 text-lg">
+      <a href="./index.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Home</a>
+      <a href="./research.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Research</a>
+      <a href="./illnesses.html" class="py-1 border-b-4 border-white" aria-current="page">Illnesses</a>
+      <a href="./medicine.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Medicine</a>
+      <a href="./psychotherapy.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Psychotherapy</a>
     </div>
+
+    <button id="mobile-menu-btn" type="button" class="md:hidden p-2 -mr-2" aria-label="View Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
   </div>
 
-  
-  <div id="mobile-menu" class="hidden md:hidden px-5 pt-2 pb-4 space-y-2">
-    <a href="/" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Home</a>
-    <a href="./research.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold" >Research</a>
-    <a href="./illnesses.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold" >Illnesses</a>
-    <a href="./medicine.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Medicine</a>
-    <a href="./psychotherapy.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Psychotherapy</a>
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-5">
+    <a href="./index.html" class="block py-3 text-xl border-t border-blue-400">Home</a>
+    <a href="./research.html" class="block py-3 text-xl border-t border-blue-400">Research</a>
+    <a href="./illnesses.html" class="block py-3 text-xl border-t border-blue-400 font-bold" aria-current="page">Illnesses</a>
+    <a href="./medicine.html" class="block py-3 text-xl border-t border-blue-400">Medicine</a>
+    <a href="./psychotherapy.html" class="block py-3 text-xl border-t border-blue-400">Psychotherapy</a>
   </div>
 </nav>
+
+<main>
+
+  <header class="max-w-6xl mx-auto px-6 pt-14 md:pt-20 pb-12">
+    <h1>Mental Illness List</h1>
+    <p class="mt-6 text-xl leading-relaxed max-w-2xl">Sorted alphabetically (A-Z). If you are on a laptop/PC, you can use CTRL+F to find what you're looking for.</p>
+  </header>
+
+  <a href="./add.html" class="group block bg-[#7ed09e] overflow-hidden">
+    <span class="max-w-6xl mx-auto px-6 flex items-end justify-between gap-4">
+      <span class="py-10 md:py-12">
+        <span class="display block text-4xl md:text-6xl font-extrabold group-hover:underline decoration-4 underline-offset-8">ADD</span>
+        <span class="block mt-3 text-lg md:text-xl max-w-xl">Stands for Attention Deficit Disorder, an older name for a type of ADHD.</span>
+      </span>
+      <img src="./assets/plants/bell.svg" alt="" class="h-32 md:h-48 w-auto shrink-0 md:mr-10 origin-bottom transition-transform duration-300 group-hover:scale-110">
+    </span>
+  </a>
+
+  <a href="./adhd.html" class="group block bg-[#ffd23f] overflow-hidden">
+    <span class="max-w-6xl mx-auto px-6 flex items-end justify-between gap-4">
+      <span class="py-10 md:py-12">
+        <span class="display block text-4xl md:text-6xl font-extrabold group-hover:underline decoration-4 underline-offset-8">ADHD</span>
+        <span class="block mt-3 text-lg md:text-xl max-w-xl">Stands for Attention-Deficit/Hyperactivity Disorder.</span>
+      </span>
+      <img src="./assets/plants/sun.svg" alt="" class="h-32 md:h-48 w-auto shrink-0 md:mr-10 origin-bottom transition-transform duration-300 group-hover:scale-110">
+    </span>
+  </a>
+
+  <a href="./anxiety.html" class="group block bg-[#ff9447] overflow-hidden">
+    <span class="max-w-6xl mx-auto px-6 flex items-end justify-between gap-4">
+      <span class="py-10 md:py-12">
+        <span class="display block text-4xl md:text-6xl font-extrabold group-hover:underline decoration-4 underline-offset-8">Anxiety</span>
+        <span class="block mt-3 text-lg md:text-xl max-w-xl">Worry or fear that does not go away, and gets in the way of school, work, or relationships.</span>
+      </span>
+      <img src="./assets/plants/daisy.svg" alt="" class="h-32 md:h-48 w-auto shrink-0 md:mr-10 origin-bottom transition-transform duration-300 group-hover:scale-110">
+    </span>
+  </a>
+
+  <a href="./depression.html" class="group block bg-[#9dbcff] overflow-hidden">
+    <span class="max-w-6xl mx-auto px-6 flex items-end justify-between gap-4">
+      <span class="py-10 md:py-12">
+        <span class="display block text-4xl md:text-6xl font-extrabold group-hover:underline decoration-4 underline-offset-8">Depression</span>
+        <span class="block mt-3 text-lg md:text-xl max-w-xl">More than just feeling sad. Symptoms last most of the day, nearly every day, for at least 2 weeks.</span>
+      </span>
+      <img src="./assets/plants/tulip.svg" alt="" class="h-32 md:h-48 w-auto shrink-0 md:mr-10 origin-bottom transition-transform duration-300 group-hover:scale-110">
+    </span>
+  </a>
+
+  <a href="./schizophrenia.html" class="group block bg-[#ffa6c9] overflow-hidden">
+    <span class="max-w-6xl mx-auto px-6 flex items-end justify-between gap-4">
+      <span class="py-10 md:py-12">
+        <span class="display block text-4xl md:text-6xl font-extrabold group-hover:underline decoration-4 underline-offset-8">Schizophrenia</span>
+        <span class="block mt-3 text-lg md:text-xl max-w-xl">A serious mental illness that affects how a person thinks, feels, and behaves.</span>
+      </span>
+      <img src="./assets/plants/poppy.svg" alt="" class="h-32 md:h-48 w-auto shrink-0 md:mr-10 origin-bottom transition-transform duration-300 group-hover:scale-110">
+    </span>
+  </a>
+</main>
+
+<footer class="bg-[#14213d] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-16 grid gap-8 md:grid-cols-2 md:items-center">
+    <div>
+      <h2>Need help now?</h2>
+      <p class="mt-4 text-lg leading-relaxed max-w-prose">If you or someone you know is struggling or in crisis, contact the 988 Suicide &amp; Crisis Lifeline (U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</p>
+    </div>
+    <div class="flex flex-wrap gap-4 md:justify-end">
+      <a href="tel:988" class="display text-2xl font-semibold bg-[#ffd23f] text-[#14213d] px-7 py-4 rounded-lg hover:bg-white">Call 988</a>
+      <a href="sms:988" class="display text-2xl font-semibold border-2 border-white px-7 py-4 rounded-lg hover:bg-white hover:text-[#14213d]">Text 988</a>
+    </div>
+  </div>
+  <p class="max-w-6xl mx-auto px-6 pb-10 text-slate-300">Mental Health Matters is a high school capstone project. It is for education only, and does not replace advice from a doctor.</p>
+</footer>
 
 <script>
   const btn = document.getElementById('mobile-menu-btn');
   const menu = document.getElementById('mobile-menu');
 
   btn.addEventListener('click', () => {
-    menu.classList.toggle('hidden');
+    const closed = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!closed));
   });
 </script>
-
-<div class="my-1.5"></div>
-<body class="bg-slate-100">
-    <div class="my-5"></div>
-    <div class="grid place-items-center">
-        <h1 class="text-3xl text-black font-bold">Mental Illness List</h1>
-    </div>
-    <div class="my-3 grid place-items-center">
-      <p class="px-24 text-black font-sans text-sm">Sorted alphabetically (A-Z), depending on the length of the list, if you are on a laptop/PC, using CTRL+F to find what you're looking for is recommended. </p>
-    </div>
-    <div class="my-3 grid place-items-start">
-      <a href="./add.html" class="px-24 text-slate-800 font-sans text-wrap hover:text-black">ADD</a>
-      <div></div> 
-      <a href="./adhd.html" class="px-24 text-slate-800 font-sans text-wrap hover:text-black">ADHD</a>
-      <div></div>
-      <a href="./anxiety.html" class="px-24 text-slate-800 font-sans text-wrap hover:text-black">Anxiety</a>
-      <div></div>
-      <a href="./depression.html" class="px-24 text-slate-800 font-sans text-wrap hover:text-black">Depression</a>
-      <div></div>
-      <a href="./schizophrenia.html" class="px-24 text-slate-800 font-sans text-wrap hover:text-black">Schizophrenia</a>
-    </div>
 </body>
+</html>

@@ -1,140 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
-<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./output.css" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
   <title>Medicine</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./style.css" rel="stylesheet">
 </head>
+<body class="bg-white">
 
-<nav class="bg-blue-500 text-white shadow-md">
-  <div class="max-w-7xl mx-auto px-1 sm:px-1 lg:px-1">
-    <div class="flex items-center justify-between h-14">
-      
-     
-      <div class="shrink-0 flex items-center">
-        <a href="/">
-          <img class="h-8 w-auto" src="./assets/mhmresearch.org.svg" alt="MHM Research" />
-        </a>
-      </div>
+<nav class="bg-blue-600 text-white">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="./index.html" class="shrink-0">
+      <img class="h-9 w-auto -ml-4" src="./assets/mhmresearch.org.svg" alt="MHM Research home">
+    </a>
 
-     
-      <div class="hidden md:flex items-center space-x-6 text-base font-sans">
-        <a href="/" class="text-white hover:text-gray-300 transition-colors">Home</a>
-        <a href="./research.html" class="text-white hover:text-gray-300 transition-colors">Research</a>
-        <a href="./illnesses.html" class="text-white hover:text-gray-300 transition-colors">Illnesses</a>
-        <a href="./medicine.html" class="text-white hover:text-gray-300 transition-colors">Medicine</a>
-        <a href="./psychotherapy.html" class="text-white hover:text-gray-300 transition-colors">Psychotherapy</a>
-      </div>
-
-      <div class="flex md:hidden">
-        <button id="mobile-menu-btn" type="button" class="p-2 text-white hover:text-gray-300 focus:outline-none" aria-label="View Menu">
-          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-
+    <div class="hidden md:flex items-center gap-7 text-lg">
+      <a href="./index.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Home</a>
+      <a href="./research.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Research</a>
+      <a href="./illnesses.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Illnesses</a>
+      <a href="./medicine.html" class="py-1 border-b-4 border-white" aria-current="page">Medicine</a>
+      <a href="./psychotherapy.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Psychotherapy</a>
     </div>
+
+    <button id="mobile-menu-btn" type="button" class="md:hidden p-2 -mr-2" aria-label="View Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
   </div>
 
-  
-  <div id="mobile-menu" class="hidden md:hidden px-5 pt-2 pb-4 space-y-2">
-    <a href="/" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Home</a>
-    <a href="./research.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold" >Research</a>
-    <a href="./illnesses.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold" >Illnesses</a>
-    <a href="./medicine.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Medicine</a>
-    <a href="./psychotherapy.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Psychotherapy</a>
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-5">
+    <a href="./index.html" class="block py-3 text-xl border-t border-blue-400">Home</a>
+    <a href="./research.html" class="block py-3 text-xl border-t border-blue-400">Research</a>
+    <a href="./illnesses.html" class="block py-3 text-xl border-t border-blue-400">Illnesses</a>
+    <a href="./medicine.html" class="block py-3 text-xl border-t border-blue-400 font-bold" aria-current="page">Medicine</a>
+    <a href="./psychotherapy.html" class="block py-3 text-xl border-t border-blue-400">Psychotherapy</a>
   </div>
 </nav>
+
+<main>
+
+  <header class="bg-[#5fd0c8] overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 md:flex md:items-end md:justify-between gap-10">
+      <div class="pt-14 md:py-24">
+        <h1>Medicine</h1>
+        <p class="mt-6 text-xl md:text-2xl leading-snug max-w-xl">Medicine can help manage the symptoms of many mental illnesses.</p>
+      </div>
+      <img src="./assets/plants/herb.svg" alt="" class="sway h-56 md:h-96 w-auto shrink-0 ml-auto mt-6 md:mr-10">
+    </div>
+  </header>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>About Medicine</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>Often works best together with <a href="./psychotherapy.html">psychotherapy</a></li>
+          <li>What works is different for everyone, it can take trying more than one medicine to find the right fit</li>
+          <li>Only a doctor or other licensed health care provider can decide if a medicine is right for you</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-6 pb-12">
+    <h2 class="pb-10">Types of Medicine</h2>
+    <div class="py-12 border-t-2 border-[#14213d] grid gap-6 md:grid-cols-3 md:gap-12">
+      <div class="flex md:block items-center gap-4">
+        <span class="inline-block bg-[#9dbcff] rounded-lg p-3 shrink-0"><img src="./assets/plants/tulip-head.svg" alt="" class="w-14 md:w-20"></span>
+        <h3 class="md:mt-4">Antidepressants</h3>
+      </div>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>Used for <a href="./depression.html">depression</a>, and often for <a href="./anxiety.html">anxiety</a> too</li>
+          <li>Common types are SSRIs and SNRIs</li>
+          <li>Usually take 4-8 weeks to work</li>
+          <li>Side effects can include upset stomach, headache, and sexual problems</li>
+        </ul>
+        <p class="mt-8 bg-[#ffd23f] rounded-lg p-6"><b>People under 25 may have an increase in suicidal thoughts or behavior, especially in the first few weeks. Tell a doctor and someone you trust right away if this happens.</b></p>
+      </div>
+    </div>
+    <div class="py-12 border-t-2 border-[#14213d] grid gap-6 md:grid-cols-3 md:gap-12">
+      <div class="flex md:block items-center gap-4">
+        <span class="inline-block bg-[#ff9447] rounded-lg p-3 shrink-0"><img src="./assets/plants/daisy-head.svg" alt="" class="w-14 md:w-20"></span>
+        <h3 class="md:mt-4">Anti-Anxiety Medicine</h3>
+      </div>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>Benzodiazepines can reduce severe anxiety in the short term, but long-term use can lead to tolerance or dependence</li>
+          <li>Buspirone is another option, it must be taken every day for 3-4 weeks to fully work</li>
+        </ul>
+      </div>
+    </div>
+    <div class="py-12 border-t-2 border-[#14213d] grid gap-6 md:grid-cols-3 md:gap-12">
+      <div class="flex md:block items-center gap-4">
+        <span class="inline-block bg-[#ffd23f] rounded-lg p-3 shrink-0"><img src="./assets/plants/sun-head.svg" alt="" class="w-14 md:w-20"></span>
+        <h3 class="md:mt-4">ADHD Medicine</h3>
+      </div>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>Stimulants are the most common medicine for <a href="./adhd.html">ADHD</a> (including <a href="./add.html">ADD</a>), they raise the levels of <b>dopamine</b> and <b>norepinephrine</b> in the brain</li>
+          <li>Side effects can include less appetite, trouble sleeping, and upset stomach</li>
+          <li>Stimulants can be misused, so they should only be taken as prescribed, and never shared</li>
+          <li>Non-stimulants are also available, but take longer to start working</li>
+        </ul>
+      </div>
+    </div>
+    <div class="py-12 border-t-2 border-[#14213d] grid gap-6 md:grid-cols-3 md:gap-12">
+      <div class="flex md:block items-center gap-4">
+        <span class="inline-block bg-[#ffa6c9] rounded-lg p-3 shrink-0"><img src="./assets/plants/poppy-head.svg" alt="" class="w-14 md:w-20"></span>
+        <h3 class="md:mt-4">Antipsychotics</h3>
+      </div>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>Used for <a href="./schizophrenia.html">schizophrenia</a>, to make symptoms like hallucinations and delusions less intense and less frequent</li>
+          <li>Some symptoms improve within days, but the full effects can take up to 6 weeks</li>
+          <li>Side effects can include weight gain, dry mouth, restlessness, and drowsiness</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#dff6f4]">
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>Staying Safe</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>Do not stop taking a medicine without talking to your doctor first</li>
+          <li>Tell your doctor about any other medicines, vitamins, supplements, and allergies</li>
+          <li>Tell your doctor about side effects, they may be able to change the dose or the medicine</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-[#14213d] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-16 grid gap-8 md:grid-cols-2 md:items-center">
+    <div>
+      <h2>Need help now?</h2>
+      <p class="mt-4 text-lg leading-relaxed max-w-prose">If you or someone you know is struggling or in crisis, contact the 988 Suicide &amp; Crisis Lifeline (U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</p>
+    </div>
+    <div class="flex flex-wrap gap-4 md:justify-end">
+      <a href="tel:988" class="display text-2xl font-semibold bg-[#ffd23f] text-[#14213d] px-7 py-4 rounded-lg hover:bg-white">Call 988</a>
+      <a href="sms:988" class="display text-2xl font-semibold border-2 border-white px-7 py-4 rounded-lg hover:bg-white hover:text-[#14213d]">Text 988</a>
+    </div>
+  </div>
+  <p class="max-w-6xl mx-auto px-6 pb-10 text-slate-300">Mental Health Matters is a high school capstone project. It is for education only, and does not replace advice from a doctor.</p>
+</footer>
 
 <script>
   const btn = document.getElementById('mobile-menu-btn');
   const menu = document.getElementById('mobile-menu');
 
   btn.addEventListener('click', () => {
-    menu.classList.toggle('hidden');
+    const closed = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!closed));
   });
 </script>
-
-<div class="my-1.5"></div>
-<body class="bg-slate-100">
-    <div class="my-5"></div>
-    <div class="grid place-items-center">
-        <h1 class="text-3xl text-black font-bold">Medicine</h1>
-    </div>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">About Medicine</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Medicine can help manage the symptoms of many mental illnesses, and often works best together with <a href="./psychotherapy.html" class="underline hover:text-slate-800">psychotherapy</a><br>
-          - What works is different for everyone, it can take trying more than one medicine to find the right fit<br>
-          - Only a doctor or other licensed health care provider can decide if a medicine is right for you
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Antidepressants</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Used for <a href="./depression.html" class="underline hover:text-slate-800">depression</a>, and often for <a href="./anxiety.html" class="underline hover:text-slate-800">anxiety</a> too<br>
-          - Common types are SSRIs and SNRIs<br>
-          - Usually take 4-8 weeks to work<br>
-          - Side effects can include upset stomach, headache, and sexual problems<br>
-          - <b>People under 25 may have an increase in suicidal thoughts or behavior, especially in the first few weeks. Tell a doctor and someone you trust right away if this happens.</b>
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Anti-Anxiety Medicine</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Benzodiazepines can reduce severe anxiety in the short term, but long-term use can lead to tolerance or dependence<br>
-          - Buspirone is another option, it must be taken every day for 3-4 weeks to fully work
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">ADHD Medicine</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Stimulants are the most common medicine for <a href="./adhd.html" class="underline hover:text-slate-800">ADHD</a> (including <a href="./add.html" class="underline hover:text-slate-800">ADD</a>), they raise the levels of <b>dopamine</b> and <b>norepinephrine</b> in the brain<br>
-          - Side effects can include less appetite, trouble sleeping, and upset stomach<br>
-          - Stimulants can be misused, so they should only be taken as prescribed, and never shared<br>
-          - Non-stimulants are also available, but take longer to start working
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Antipsychotics</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Used for <a href="./schizophrenia.html" class="underline hover:text-slate-800">schizophrenia</a>, to make symptoms like hallucinations and delusions less intense and less frequent<br>
-          - Some symptoms improve within days, but the full effects can take up to 6 weeks<br>
-          - Side effects can include weight gain, dry mouth, restlessness, and drowsiness
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Staying Safe</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Do not stop taking a medicine without talking to your doctor first<br>
-          - Tell your doctor about any other medicines, vitamins, supplements, and allergies<br>
-          - Tell your doctor about side effects, they may be able to change the dose or the medicine
-        </p>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          This page is for education only, and does not replace advice from a doctor.
-        </p>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          <b>If you or someone you know is struggling or in crisis, call or text 988 (Suicide &amp; Crisis Lifeline, U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</b>
-        </p>
-    <div class="my-5"></div>
 </body>
 </html>

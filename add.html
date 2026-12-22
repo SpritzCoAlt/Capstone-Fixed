@@ -1,105 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
-<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./output.css" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
   <title>ADD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./style.css" rel="stylesheet">
 </head>
+<body class="bg-white">
 
-<nav class="bg-blue-500 text-white shadow-md">
-  <div class="max-w-7xl mx-auto px-1 sm:px-1 lg:px-1">
-    <div class="flex items-center justify-between h-14">
-      
-     
-      <div class="shrink-0 flex items-center">
-        <a href="/">
-          <img class="h-8 w-auto" src="./assets/mhmresearch.org.svg" alt="MHM Research" />
-        </a>
-      </div>
+<nav class="bg-blue-600 text-white">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="./index.html" class="shrink-0">
+      <img class="h-9 w-auto -ml-4" src="./assets/mhmresearch.org.svg" alt="MHM Research home">
+    </a>
 
-     
-      <div class="hidden md:flex items-center space-x-6 text-base font-sans">
-        <a href="/" class="text-white hover:text-gray-300 transition-colors">Home</a>
-        <a href="./research.html" class="text-white hover:text-gray-300 transition-colors">Research</a>
-        <a href="./illnesses.html" class="text-white hover:text-gray-300 transition-colors">Illnesses</a>
-        <a href="./medicine.html" class="text-white hover:text-gray-300 transition-colors">Medicine</a>
-        <a href="./psychotherapy.html" class="text-white hover:text-gray-300 transition-colors">Psychotherapy</a>
-      </div>
-
-      <div class="flex md:hidden">
-        <button id="mobile-menu-btn" type="button" class="p-2 text-white hover:text-gray-300 focus:outline-none" aria-label="View Menu">
-          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
-      </div>
-
+    <div class="hidden md:flex items-center gap-7 text-lg">
+      <a href="./index.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Home</a>
+      <a href="./research.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Research</a>
+      <a href="./illnesses.html" class="py-1 border-b-4 border-white" aria-current="page">Illnesses</a>
+      <a href="./medicine.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Medicine</a>
+      <a href="./psychotherapy.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Psychotherapy</a>
     </div>
+
+    <button id="mobile-menu-btn" type="button" class="md:hidden p-2 -mr-2" aria-label="View Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
   </div>
 
-  
-  <div id="mobile-menu" class="hidden md:hidden px-5 pt-2 pb-4 space-y-2">
-    <a href="/" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Home</a>
-    <a href="./research.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold" >Research</a>
-    <a href="./illnesses.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold" >Illnesses</a>
-    <a href="./medicine.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Medicine</a>
-    <a href="./psychotherapy.html" class="block py-2 text-base text-white hover:text-gray-300 font-semibold">Psychotherapy</a>
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-5">
+    <a href="./index.html" class="block py-3 text-xl border-t border-blue-400">Home</a>
+    <a href="./research.html" class="block py-3 text-xl border-t border-blue-400">Research</a>
+    <a href="./illnesses.html" class="block py-3 text-xl border-t border-blue-400 font-bold" aria-current="page">Illnesses</a>
+    <a href="./medicine.html" class="block py-3 text-xl border-t border-blue-400">Medicine</a>
+    <a href="./psychotherapy.html" class="block py-3 text-xl border-t border-blue-400">Psychotherapy</a>
   </div>
 </nav>
+
+<main>
+
+  <header class="bg-[#7ed09e] overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 md:flex md:items-end md:justify-between gap-10">
+      <div class="pt-14 md:py-24">
+        <h1>ADD</h1>
+        <p class="mt-6 text-xl md:text-2xl leading-snug max-w-xl">Stands for Attention Deficit Disorder, an older name for a type of ADHD.</p>
+      </div>
+      <img src="./assets/plants/bell.svg" alt="" class="sway h-56 md:h-96 w-auto shrink-0 ml-auto mt-6 md:mr-10">
+    </div>
+  </header>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>About ADD</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>ADD is an older name that is no longer an official diagnosis, it was replaced by <a href="./adhd.html">ADHD</a> in 1987</li>
+          <li>Today, what people call ADD is usually diagnosed as ADHD, predominantly inattentive presentation</li>
+          <li>The main difference is that there is little to no hyperactivity, the person mostly struggles with attention</li>
+          <li>Often missed, especially in girls, because the symptoms are quieter and less disruptive</li>
+          <li>Treatable, most often with medicine, behavioral therapy, and support at school</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#e3f6ea]">
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>Symptoms of ADD</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="grid sm:grid-cols-2 gap-x-10 text-xl leading-snug">
+          <li class="py-4 border-t-2 border-[#14213d]">Trouble staying focused on schoolwork, reading, or conversations</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Making careless mistakes, or missing details</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Seeming not to listen when spoken to</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Starting tasks but not finishing them</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Trouble with organization and managing time</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Avoiding tasks that need long periods of focus</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Losing things often</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Getting distracted easily, or daydreaming</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Forgetfulness in daily activities</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>Causes of ADD</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <p class="max-w-prose">Since ADD is a type of ADHD, the causes are the same. Scientists are still unsure on the exact cause, but genetics play a large role, and it often runs in families. Other possible risk factors include being born early, low birth weight, brain injury, and exposure to lead, alcohol, or tobacco during pregnancy or at a young age. Medicines that raise <b>dopamine</b> and <b>norepinephrine</b> often help with symptoms, so these brain chemicals are thought to be involved.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid md:grid-cols-2" aria-label="Treatment">
+    <a href="./psychotherapy.html" class="group bg-[#ff8f7d] flex items-end justify-between gap-4 overflow-hidden px-6 md:px-12">
+      <span class="py-14">
+        <span class="display block text-3xl md:text-4xl font-extrabold group-hover:underline decoration-4 underline-offset-4">Psychotherapy</span>
+        <span class="block mt-3 text-lg max-w-xs">Types of therapy, and how to find a therapist.</span>
+      </span>
+      <img src="./assets/plants/pair.svg" alt="" class="h-44 md:h-56 w-auto shrink-0">
+    </a>
+    <a href="./medicine.html" class="group bg-[#5fd0c8] flex items-end justify-between gap-4 overflow-hidden px-6 md:px-12">
+      <span class="py-14">
+        <span class="display block text-3xl md:text-4xl font-extrabold group-hover:underline decoration-4 underline-offset-4">Medicine</span>
+        <span class="block mt-3 text-lg max-w-xs">How different medicines help, and how to use them safely.</span>
+      </span>
+      <img src="./assets/plants/herb.svg" alt="" class="h-44 md:h-56 w-auto shrink-0">
+    </a>
+  </section>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-14">
+      <h2>Other illnesses</h2>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="./adhd.html" class="display text-xl font-semibold bg-[#ffd23f] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">ADHD</a>
+        <a href="./anxiety.html" class="display text-xl font-semibold bg-[#ff9447] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Anxiety</a>
+        <a href="./depression.html" class="display text-xl font-semibold bg-[#9dbcff] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Depression</a>
+        <a href="./schizophrenia.html" class="display text-xl font-semibold bg-[#ffa6c9] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Schizophrenia</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-[#14213d] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-16 grid gap-8 md:grid-cols-2 md:items-center">
+    <div>
+      <h2>Need help now?</h2>
+      <p class="mt-4 text-lg leading-relaxed max-w-prose">If you or someone you know is struggling or in crisis, contact the 988 Suicide &amp; Crisis Lifeline (U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</p>
+    </div>
+    <div class="flex flex-wrap gap-4 md:justify-end">
+      <a href="tel:988" class="display text-2xl font-semibold bg-[#ffd23f] text-[#14213d] px-7 py-4 rounded-lg hover:bg-white">Call 988</a>
+      <a href="sms:988" class="display text-2xl font-semibold border-2 border-white px-7 py-4 rounded-lg hover:bg-white hover:text-[#14213d]">Text 988</a>
+    </div>
+  </div>
+  <p class="max-w-6xl mx-auto px-6 pb-10 text-slate-300">Mental Health Matters is a high school capstone project. It is for education only, and does not replace advice from a doctor.</p>
+</footer>
 
 <script>
   const btn = document.getElementById('mobile-menu-btn');
   const menu = document.getElementById('mobile-menu');
 
   btn.addEventListener('click', () => {
-    menu.classList.toggle('hidden');
+    const closed = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!closed));
   });
 </script>
-
-<div class="my-1.5"></div>
-<body class="bg-slate-100">
-    <div class="my-5"></div>
-    <div class="grid place-items-center">
-        <h1 class="text-3xl text-black font-bold">ADD</h1>
-        <div class="my-0.5"></div>
-        <p class="px-4 text-black font-sans text-xl">About ADD</p>
-    </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Stands for Attention Deficit Disorder<br>
-          - ADD is an older name that is no longer an official diagnosis, it was replaced by <a href="./adhd.html" class="underline hover:text-slate-800">ADHD</a> in 1987<br>
-          - Today, what people call ADD is usually diagnosed as ADHD, predominantly inattentive presentation<br>
-          - The main difference is that there is little to no hyperactivity, the person mostly struggles with attention<br>
-          - Often missed, especially in girls, because the symptoms are quieter and less disruptive<br>
-          - Treatable, most often with medicine, behavioral therapy, and support at school
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Symptoms of ADD</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          - Trouble staying focused on schoolwork, reading, or conversations<br>
-          - Making careless mistakes, or missing details<br>
-          - Seeming not to listen when spoken to<br>
-          - Starting tasks but not finishing them<br>
-          - Trouble with organization and managing time<br>
-          - Avoiding tasks that need long periods of focus<br>
-          - Losing things often<br>
-          - Getting distracted easily, or daydreaming<br>
-          - Forgetfulness in daily activities
-        </p>
-        <div class="my-0.5"></div>
-        <div class="grid place-items-center">
-          <p class="px-4 text-black font-sans text-xl">Causes of ADD</p>
-        </div>
-        <div class="my-1"></div>
-        <p class="px-4 text-black font-sans text-wrap">
-          Since ADD is a type of ADHD, the causes are the same. Scientists are still unsure on the exact cause, but genetics play a large role, and it often runs in families. Other possible risk factors include being born early, low birth weight, brain injury, and exposure to lead, alcohol, or tobacco during pregnancy or at a young age. Medicines that raise <b>dopamine</b> and <b>norepinephrine</b> often help with symptoms, so these brain chemicals are thought to be involved.
-        </p>
-    <div class="space-x-8"></div>
 </body>
 </html>
