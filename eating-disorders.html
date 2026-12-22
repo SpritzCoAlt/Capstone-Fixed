@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eating Disorders</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="./style.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+
+<nav class="bg-blue-600 text-white">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="./index.html" class="shrink-0">
+      <img class="h-9 w-auto -ml-4" src="./assets/mhmresearch.org.svg" alt="MHM Research home">
+    </a>
+
+    <div class="hidden md:flex items-center gap-7 text-lg">
+      <a href="./index.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Home</a>
+      <a href="./research.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Research</a>
+      <a href="./illnesses.html" class="py-1 border-b-4 border-white" aria-current="page">Illnesses</a>
+      <a href="./medicine.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Medicine</a>
+      <a href="./psychotherapy.html" class="py-1 border-b-4 border-transparent hover:border-blue-300">Psychotherapy</a>
+    </div>
+
+    <button id="mobile-menu-btn" type="button" class="md:hidden p-2 -mr-2" aria-label="View Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-5">
+    <a href="./index.html" class="block py-3 text-xl border-t border-blue-400">Home</a>
+    <a href="./research.html" class="block py-3 text-xl border-t border-blue-400">Research</a>
+    <a href="./illnesses.html" class="block py-3 text-xl border-t border-blue-400 font-bold" aria-current="page">Illnesses</a>
+    <a href="./medicine.html" class="block py-3 text-xl border-t border-blue-400">Medicine</a>
+    <a href="./psychotherapy.html" class="block py-3 text-xl border-t border-blue-400">Psychotherapy</a>
+  </div>
+</nav>
+
+<main>
+
+  <header class="bg-[#c5e384] overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6 md:flex md:items-end md:justify-between gap-10">
+      <div class="pt-14 md:py-24">
+        <h1>Eating Disorders</h1>
+        <p class="mt-6 text-xl md:text-2xl leading-snug max-w-xl">Serious illnesses that cause severe problems with eating behavior. They are not a choice.</p>
+      </div>
+      <img src="./assets/plants/lily.svg" alt="" class="sway h-56 md:h-96 w-auto shrink-0 ml-auto mt-6 md:mr-10">
+    </div>
+  </header>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>About Eating Disorders</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="dots">
+          <li>~3% of teens (ages 13-18) have had an eating disorder at some point, it is more common in girls but affects boys too</li>
+          <li>A person can be underweight, average weight, or overweight, and can look healthy</li>
+          <li><b>Anorexia nervosa:</b> severely limiting food, with an intense fear of gaining weight</li>
+          <li><b>Bulimia nervosa:</b> binge eating, followed by unhealthy behaviors to make up for it</li>
+          <li><b>Binge-eating disorder:</b> eating large amounts in a short time, with feelings of shame or guilt</li>
+          <li><b>ARFID:</b> avoiding many foods or eating very little, often from a lack of interest in food</li>
+          <li>Treatable, most often with therapy, medical care, and nutrition counseling. Family-based treatment can help teens especially</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#f2f9e2]">
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>Symptoms of Eating Disorders</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <ul class="grid sm:grid-cols-2 gap-x-10 text-xl leading-snug">
+          <li class="py-4 border-t-2 border-[#14213d]">Eating very little, or cutting out more and more foods</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Eating large amounts in a short time</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Eating alone or in secret</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Feeling shame, guilt, or distress about eating</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Intense fear of gaining weight</li>
+          <li class="py-4 border-t-2 border-[#14213d]">A distorted view of their own body</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Exercising far too much</li>
+          <li class="py-4 border-t-2 border-[#14213d]">Little interest in food</li>
+        </ul>
+        <p class="mt-10 bg-[#c5e384] rounded-lg p-6 text-xl leading-relaxed"><b>Eating disorders can be life-threatening, but people can recover with treatment.</b> Talk to a doctor or an adult you trust, or find support at the <a href="https://www.nationaleatingdisorders.org/get-help/">National Eating Disorders Association</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid gap-8 md:grid-cols-3 md:gap-12">
+      <h2>Causes of Eating Disorders</h2>
+      <div class="md:col-span-2 text text-lg leading-relaxed">
+        <p class="max-w-prose">The exact cause of eating disorders is not fully understood. Most suspected is a mix of genetic, biological, behavioral, psychological, and social factors. They often happen together with depression, anxiety, or substance use disorders.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="grid md:grid-cols-2" aria-label="Treatment">
+    <a href="./psychotherapy.html" class="group bg-[#ff8f7d] flex items-end justify-between gap-4 overflow-hidden px-6 md:px-12">
+      <span class="py-14">
+        <span class="display block text-3xl md:text-4xl font-extrabold group-hover:underline decoration-4 underline-offset-4">Psychotherapy</span>
+        <span class="block mt-3 text-lg max-w-xs">Types of therapy, and how to find a therapist.</span>
+      </span>
+      <img src="./assets/plants/pair.svg" alt="" class="h-44 md:h-56 w-auto shrink-0">
+    </a>
+    <a href="./medicine.html" class="group bg-[#5fd0c8] flex items-end justify-between gap-4 overflow-hidden px-6 md:px-12">
+      <span class="py-14">
+        <span class="display block text-3xl md:text-4xl font-extrabold group-hover:underline decoration-4 underline-offset-4">Medicine</span>
+        <span class="block mt-3 text-lg max-w-xs">How different medicines help, and how to use them safely.</span>
+      </span>
+      <img src="./assets/plants/herb.svg" alt="" class="h-44 md:h-56 w-auto shrink-0">
+    </a>
+  </section>
+
+  <section>
+    <div class="max-w-6xl mx-auto px-6 py-14">
+      <h2>Other illnesses</h2>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="./add.html" class="display text-xl font-semibold bg-[#7ed09e] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">ADD</a>
+        <a href="./adhd.html" class="display text-xl font-semibold bg-[#ffd23f] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">ADHD</a>
+        <a href="./anxiety.html" class="display text-xl font-semibold bg-[#ff9447] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Anxiety</a>
+        <a href="./bipolar.html" class="display text-xl font-semibold bg-[#c9adf7] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Bipolar Disorder</a>
+        <a href="./bpd.html" class="display text-xl font-semibold bg-[#7fd6f2] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">BPD</a>
+        <a href="./depression.html" class="display text-xl font-semibold bg-[#9dbcff] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Depression</a>
+        <a href="./ocd.html" class="display text-xl font-semibold bg-[#a5e6d6] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">OCD</a>
+        <a href="./ptsd.html" class="display text-xl font-semibold bg-[#ffb938] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">PTSD</a>
+        <a href="./schizophrenia.html" class="display text-xl font-semibold bg-[#ffa6c9] px-5 py-3 rounded-lg hover:underline decoration-2 underline-offset-4">Schizophrenia</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bg-[#14213d] text-white">
+  <div class="max-w-6xl mx-auto px-6 py-16 grid gap-8 md:grid-cols-2 md:items-center">
+    <div>
+      <h2>Need help now?</h2>
+      <p class="mt-4 text-lg leading-relaxed max-w-prose">If you or someone you know is struggling or in crisis, contact the 988 Suicide &amp; Crisis Lifeline (U.S.). It is free and open 24/7. If someone is in immediate danger, call 911.</p>
+    </div>
+    <div class="flex flex-wrap gap-4 md:justify-end">
+      <a href="tel:988" class="display text-2xl font-semibold bg-[#ffd23f] text-[#14213d] px-7 py-4 rounded-lg hover:bg-white">Call 988</a>
+      <a href="sms:988" class="display text-2xl font-semibold border-2 border-white px-7 py-4 rounded-lg hover:bg-white hover:text-[#14213d]">Text 988</a>
+    </div>
+  </div>
+  <p class="max-w-6xl mx-auto px-6 pb-10 text-slate-300">Mental Health Matters is a high school capstone project. It is for education only, and does not replace advice from a doctor.</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  btn.addEventListener('click', () => {
+    const closed = menu.classList.toggle('hidden');
+    btn.setAttribute('aria-expanded', String(!closed));
+  });
+</script>
+</body>
+</html>
